@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    
+    <fieldset>
+        <h1><center>Hotel Room Booking Form </center></h1>
+        
+        <form action="./" name="daa" target="_self"  method="get">
+          <center>
+            <label for="name">Full Name:</label> 
+            <input type="text" name="name " id="name" 
+            placeholder="enter you name">
+        </center>
+
+           <center> <br>
+            <label for="Email">Email:</label>
+            <input type="email" name="email" id="email"
+            placeholder="Enter your email" required> </center>
+
+            <center><br>
+                <label for="number">Phone:</label>
+                <input type="number">
+
+            </center>
+            <center>
+            <br>
+            <label for="dob">Check-in Date:</label>
+            <input type="date">
+            </center>
+            <center>
+           
+
+            <br>
+            <label for="dob">Check-out Date:</label>
+
+            
+                <input type="date">
+             </center><br>   
+            <center>
+                <label for="lang">Room Type:</label>
+                <select name="lang" id="lang">
+                    <option value="single room">Single Room</option>
+                    <option value="double room">Double Room</option>
+                    <option value="queen room">Queen Room</option>
+
+                </select>
+            </center>  
+            <br>
+            <center>
+           <label for="number">Numbe of guest:</label>
+           <input type="number" min="1">
+           </center>
+           <br>
+           <center>
+            <label for="special">Special Requests:</label>
+            </center>
+            <center>
+            <textarea name="special" id="special"></textarea>
+           </center>
+           <br>
+           <center>
+            <div class="button">
+                <button type="submit">Book Now</button>
+                <button type="reset">Reset Form</button>
+
+            </div>
+           </center>
+
+
+
+
+        </form>
+
+
+    </fieldset>
+
+</body>
+</html>
